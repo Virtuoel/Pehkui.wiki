@@ -1,5 +1,5 @@
 This (**EXTREMELY WIP**) wiki describes the latest version of Pehkui, and aims to be applicable to both the Fabric and Forge versions.  
-The Fabric version is the actively supported version. The Forge version is not supported as actively.  
+The Fabric version is the actively supported version and will receive features, updates, and fixes first. The Forge version is not supported as actively.  
   
 #### FAQ (WIP)
 ##### What Minecraft versions does Pehkui support?  
@@ -12,23 +12,24 @@ Refer to the [installation](https://github.com/Virtuoel/Pehkui/wiki#installation
 -->
 
 <!---
-##### How do I (as a player) change the size of an entity?  
+##### What does changing the scale of an entity do?  
+Refer to the [scale type page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Scale-Types) for what scale types are available and how they affect entities.
+-->
+
+<!---
+##### How do I (as a player) change the scale of an entity?  
 Refer to the [command page (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for how to use the `/scale` command to change the size of entities.
 -->
 
-<!---
 ##### What parts of this mod are configurable?  
-Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for the available config options and what they do.
--->
+Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Configuration-Options) for the available config options and what they do.
 
-<!---
 ##### How can I stay scaled after I die?  
 Add the scale type you want to keep to the `scalesKeptOnRespawn` array in the config.  
-Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for more information.
--->
+Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Configuration-Options) for more information.
 
 <!---
-##### How do I (as a mod developer) change the size of an entity?  
+##### How do I (as a mod developer) change the scale of an entity?  
 Refer to the [API pages (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for how to use `ScaleType`s and `ScaleModifier`s to change the size of entities.
 -->
 
