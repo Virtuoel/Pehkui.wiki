@@ -11,27 +11,23 @@ For the Forge version, the most recently released jar can be used on 1.16.5 only
 Refer to the [installation](https://github.com/Virtuoel/Pehkui/wiki#installation-details) section below for what's needed to install this mod on Fabric or Forge.  
 -->
 
-<!---
 ##### What does changing the scale of an entity do?  
 Refer to the [scale type page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Scale-Types) for what scale types are available and how they affect entities.
--->
 
-<!---
 ##### How do I (as a player) change the scale of an entity?  
-Refer to the [command page (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for how to use the `/scale` command to change the size of entities.
--->
+Refer to the [command page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Commands) for how to use the `/scale` command to change the size of entities.
 
 ##### What parts of this mod are configurable?  
 Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Configuration-Options) for the available config options and what they do.
 
+<!---
 ##### How can I stay scaled after I die?  
 Add the scale type you want to keep to the `scalesKeptOnRespawn` array in the config.  
 Refer to the [config page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Configuration-Options) for more information.
-
-<!---
-##### How do I (as a mod developer) change the scale of an entity?  
-Refer to the [API pages (WIP)](https://github.com/Virtuoel/Pehkui/wiki) for how to use `ScaleType`s and `ScaleModifier`s to change the size of entities.
 -->
+
+##### How do I (as a mod developer) change the scale of an entity?  
+Refer to the [API page (WIP)](https://github.com/Virtuoel/Pehkui/wiki/Mod-Developer-API) for how to use `ScaleType`s and `ScaleModifier`s to change the size of entities.
 
 <!---
 #### Installation details
